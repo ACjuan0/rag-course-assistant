@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>课程答疑助手</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<nav class="tabs">
+    <button class="tab active" data-view="chat">💬 问答</button>
+    <button class="tab" data-view="records">📚 记录</button>
+</nav>
+
+<main id="view-chat" class="view">
+    <div class="chat-container">
+        <div class="chat-head">
+            <h1>📚 课程答疑助手</h1>
+            <button id="new-chat-btn" class="new-chat-btn" title="开启新会话">🔄 新对话</button>
+        </div>
+        <div id="chat-box" class="chat-box">
+            <div class="msg msg-ai">你好！我是基于课程知识库的答疑助手，请提问。</div>
+        </div>
+        <form id="ask-form" class="ask-form">
+            <input id="question-input" type="text" placeholder="例如：三次握手是干什么的？" autocomplete="off">
+            <button type="submit" id="send-btn">发送</button>
+        </form>
+    </div>
+</main>
+
+<main id="view-records" class="view hidden">
+    <div class="chat-container">
+        <div id="records-list" class="records">
+            <p class="records-tip">正在加载历史记录…</p>
+        </div>
+    </div>
+</main>
+
+<script src="/static/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "说明": "检索评测集：question=测试问题；expect.doc=期望文档名(包含匹配)；expect.page=期望页码(±1容忍)；无 expect 的是无答案题，期望被拒答",
+  "cases": [
+    {"question": "三次握手是干什么的？", "expect": {"doc": "传输层2", "page": 75}},
+    {"question": "子网掩码的作用是什么？", "expect": {"doc": "网络层2", "page": 41}},
+    {"question": "以太网的争用期是怎么定义的？", "expect": {"doc": "数据链路层2", "page": 44}},
+    {"question": "什么是VLAN？", "expect": {"doc": "数据链路层3", "page": 48}},
+    {"question": "奈氏准则的内容是什么？", "expect": {"doc": "物理层", "page": 37}},
+    {"question": "以太网网卡的MAC地址有什么用？", "expect": {"doc": "数据链路层2", "page": 21}},
+    {"question": "电路交换和分组交换有什么区别？", "expect": {"doc": "概述", "page": 52}},
+    {"question": "DHCP是干什么用的？", "expect": {"doc": "网络层5", "page": 39}},
+    {"question": "显式拥塞通知ECN是什么？", "expect": {"doc": "网络层9", "page": 19}},
+    {"question": "CIDR无分类编址是什么？", "expect": {"doc": "网络层2", "page": 34}},
+    {"question": "TCP报文段首部有哪些字段？", "expect": {"doc": "运输层3", "page": 23}},
+    {"question": "互联网能不能像电信网一样由网络负责可靠交付？", "expect": {"doc": "网络层", "page": 7}},
+    {"question": "学校食堂几点开门？", "no_answer": true},
+    {"question": "红楼梦的作者是谁？", "no_answer": true}
+  ]
+}
